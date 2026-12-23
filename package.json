@@ -41,9 +41,7 @@
     "prisma:generate": "npx prisma generate --schema=tests/prisma/schema.prisma",
     "prisma:migrate": "npx prisma migrate dev --schema=tests/prisma/schema.prisma",
     "prisma:reset": "npx prisma db push --force-reset --skip-generate --schema=tests/prisma/schema.prisma",
-    "prepublishOnly": "npm run build",
-    "sonar-cli": "sonar-scanner   -Dsonar.projectKey=b   -Dsonar.sources=./src   -Dsonar.host.url=http://localhost:9000",
-    "sonar": "npm run sonar-cli && npx tsx scripts/sonar.ts"
+    "prepublishOnly": "npm run build"
   },
   "keywords": [
     "prisma",
