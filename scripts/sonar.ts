@@ -99,7 +99,7 @@ async function fetchAndLogSonarIssues(token: string, projectKey: string = 'b') {
   }
 }
 
-const token = 'sqp_0d5fbc16a275fceb6458d193a8aa8a975956edc1'
+const token = process.env.SONAR_TOKEN
 if (!token) {
   console.error('SONAR_TOKEN environment variable is required')
   process.exit(1)
